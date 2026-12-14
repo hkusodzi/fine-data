@@ -4,3 +4,4 @@ seaborn
 scikit-learn
 imbalanced-learn
 openpyxl
+streamlit_option_menu
